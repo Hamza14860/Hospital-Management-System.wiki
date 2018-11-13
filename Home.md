@@ -1,0 +1,1 @@
+This project is based on Web Dev/Designing and uses Oracle DBMS, Apache Server ,PHP, HTML, CSS
